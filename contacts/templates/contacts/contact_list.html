@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Your contacts</h2>
+<ul>
+  {% for c in contacts %}
+    <li>{{ c.name }} — {{ c.email }} ({{ c.created_at }})</li>
+  {% empty %}
+    <li>No contacts yet.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
